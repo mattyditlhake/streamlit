@@ -96,7 +96,7 @@ st.markdown("""
 # Header
 st.markdown("""
     <div style='background-color: white; padding: 30px; border-radius: 15px; margin-bottom: 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);'>
-        <h1 style='text-align: center; color: #333; margin-bottom: 10px;'>📊 Excel Deduplication Tool</h1>
+        <h1 style='text-align: center; color: #333; margin-bottom: 10px;'>📊 Excel Deduplication Enable Benefit Tool</h1>
         <p style='text-align: center; color: #666; font-size: 18px;'>Upload your Excel file to remove duplicate entries</p>
     </div>
     """, unsafe_allow_html=True)
