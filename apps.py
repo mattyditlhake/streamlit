@@ -4,7 +4,7 @@ from io import BytesIO
 
 # Page configuration
 st.set_page_config(
-    page_title="Excel Deduplication Tool",
+    page_title="Excel Deduplication For Enable Benefits Tool",
     page_icon="📊",
     layout="wide"
 )
